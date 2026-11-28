@@ -13,10 +13,6 @@ choose **More info → Run anyway** — the installer is not code-signed yet.
 Step-by-step guide (Vietnamese and English), including the `.msi` alternative:
 [docs/INSTALL-WINDOWS.md](docs/INSTALL-WINDOWS.md).
 
-> The Releases page is reachable only when this repository is public or you are
-> a collaborator. To let anyone download the installer, make the repository
-> public (Settings → General → Danger Zone → Change visibility).
-
 ## What is inside
 
 | Path | Purpose |
