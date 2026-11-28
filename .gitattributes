@@ -1,0 +1,7 @@
+# The vendored PDF libraries under web/vendor/ are 2.5 MB of third-party code and
+# dominate the line count, which made GitHub label this repository "HTML" even
+# though the work is a Rust calculation engine (2,019 lines) behind a Tauri shell.
+# Marking vendor code as documentation keeps the language badge honest.
+web/vendor/** linguist-vendored linguist-documentation
+web/index.html linguist-vendored linguist-documentation
+*.min.js linguist-vendored linguist-documentation
